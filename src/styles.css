@@ -1,0 +1,140 @@
+:root {
+  color-scheme: light;
+  --bg: #f4f6f8;
+  --card: #ffffff;
+  --text: #18212f;
+  --muted: #627084;
+  --primary: #54d39a;
+  --primary-dark: #31b67f;
+  --border: #dbe3ea;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.popup {
+  width: 360px;
+  min-height: 420px;
+  padding: 16px;
+}
+
+.page {
+  padding: 24px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(30, 50, 80, 0.08);
+}
+
+.card.large {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.header-row,
+.button-row,
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.summary-block {
+  margin: 16px 0;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 11px 16px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+button.primary {
+  width: 100%;
+  background: var(--primary);
+  color: #111;
+}
+
+button.primary:hover {
+  background: var(--primary-dark);
+}
+
+button.ghost {
+  background: #eef3f7;
+  color: var(--text);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.details,
+.json-box {
+  width: 100%;
+  background: #0f1720;
+  color: #dff7ec;
+  border-radius: 12px;
+  padding: 12px;
+  border: 0;
+  overflow: auto;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.details {
+  min-height: 160px;
+  white-space: pre-wrap;
+}
+
+.json-box {
+  min-height: 180px;
+  resize: vertical;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font: inherit;
+}
+
+.settings-list {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+h1, h2, p {
+  margin-top: 0;
+}

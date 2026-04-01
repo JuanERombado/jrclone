@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JRClone Profile</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card large">
+        <h1>JRClone profile</h1>
+        <p class="muted">Store your common answers locally. Add custom Q/A pairs for fields the extension misses.</p>
+
+        <form id="profileForm" class="form-grid">
+          <label>First name<input name="firstName" /></label>
+          <label>Last name<input name="lastName" /></label>
+          <label>Full name<input name="fullName" /></label>
+          <label>Email<input name="email" type="email" /></label>
+          <label>Phone<input name="phone" /></label>
+          <label>City<input name="locationCity" /></label>
+          <label>State<input name="locationState" /></label>
+          <label>LinkedIn<input name="linkedin" /></label>
+          <label>Portfolio<input name="portfolio" /></label>
+          <label>Website<input name="website" /></label>
+          <label>Visa status<input name="visaStatus" /></label>
+          <label>Sponsorship<input name="sponsorship" /></label>
+          <label>Remote preference<input name="remotePreference" /></label>
+          <label>Current title<input name="currentTitle" /></label>
+          <label>Years experience<input name="yearsExperience" /></label>
+          <label>Desired compensation<input name="desiredCompensation" /></label>
+          <label>Start date<input name="startDate" /></label>
+        </form>
+
+        <h2>Custom answers (JSON object)</h2>
+        <textarea id="customAnswers" class="json-box" spellcheck="false"></textarea>
+
+        <h2>Label aliases (JSON object)</h2>
+        <textarea id="labelAliases" class="json-box" spellcheck="false"></textarea>
+
+        <h2>Settings</h2>
+        <form id="settingsForm" class="settings-list">
+          <label><input type="checkbox" name="autoScroll" /> Auto-scroll while filling</label>
+          <label><input type="checkbox" name="highlightFilled" /> Highlight filled fields</label>
+          <label><input type="checkbox" name="allowSelects" /> Fill dropdowns</label>
+          <label><input type="checkbox" name="allowCheckboxes" /> Allow future checkbox/radio support</label>
+          <label><input type="checkbox" name="dryRun" /> Dry run (no actual typing)</label>
+        </form>
+
+        <div class="button-row">
+          <button id="saveAll" class="primary">Save</button>
+          <span id="saveStatus" class="muted"></span>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./options.js"></script>
+  </body>
+</html>
